@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Etnika Aksara - Arsip Alat Musik Nusantara Premium</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <audio id="ambience-audio" src="audio/ambience-nusantara.mp3" loop></audio>
+    <audio id="angklung-sound" src="audio/angklung.mp3"></audio>
+    <audio id="gamelan-sound" src="audio/gamelan.mp3"></audio>
+    <audio id="sasando-sound" src="audio/sasando.mp3"></audio>
+    <header class="premiere-header">
+        <div class="header-content">
+            <h1 class="logo">Etnika Aksara</h1>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#grid-musik">Koleksi</a></li>
+                    <li><a href="#section-artikel">Aksara</a></li>
+                    <li><a href="#galeri">Galeri</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="ambience-control">
+            <button id="ambience-toggle" class="micro-interaction" aria-label="Toggle background music">
+                <span class="icon-text">🎶 ON</span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero-section" class="premiere-hero section-fade-in">
+            <div class="hero-overlay">
+                <h2 class="cinzel">Simfoni Abadi Nusantara</h2>
+                <p>Jelajahi warisan suara kerajaan yang termaktub dalam kayu, bambu, dan perunggu.</p>
+                <a href="#grid-musik" class="cta-button">Jelajahi Koleksi</a>
+            </div>
+        </section>
+
+        <section id="grid-musik" class="section-padding">
+            <h2 class="section-title cinzel section-fade-in">Koleksi Adipati</h2>
+            <p class="section-subtitle section-fade-in">Pilihan kurasi alat musik paling otentik dari seluruh kepulauan.</p>
+
+            <div class="music-grid">
+                <div class="music-card section-fade-in" data-instrument="angklung">
+                    <img src="angklung.jpg" alt="Angklung" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Angklung</h3>
+                        <p>Alat musik multitonal dari bambu, dimainkan dengan digoyangkan. Simbol persatuan Jawa Barat.</p>
+                        <button class="play-button micro-interaction" data-audio-target="angklung-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="music-card section-fade-in" data-instrument="gamelan">
+                    <img src="gamelan.jpeg" alt="Gamelan" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Gamelan</h3>
+                        <p>Ensembel musik tradisional Jawa, Sunda, dan Bali. Menciptakan harmoni suara mistis.</p>
+                        <button class="play-button micro-interaction" data-audio-target="gamelan-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="music-card section-fade-in" data-instrument="sasando">
+                    <img src="sasando.jpeg" alt="Sasando" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Sasando</h3>
+                        <p>Alat musik petik dari Rote, NTT. Bentuknya unik menyerupai kipas dari daun lontar.</p>
+                        <button class="play-button micro-interaction" data-audio-target="sasando-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="music-card section-fade-in" data-instrument="kolintang">
+                    <img src="kolintang.jpeg" alt="Kolintang" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Kolintang</h3>
+                        <p>Alat musik pukul dari kayu yang disusun berderet dari Minahasa, Sulawesi Utara.</p>
+                        <button class="play-button micro-interaction" data-audio-target="kolintang-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="music-card section-fade-in" data-instrument="tifa">
+                    <img src="tida.jpeg" alt="Tifa" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Tifa</h3>
+                        <p>Alat musik tabuh mirip drum dari Papua dan Maluku. Irama yang melambangkan semangat.</p>
+                        <button class="play-button micro-interaction" data-audio-target="tifa-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="music-card section-fade-in" data-instrument="serunai">
+                    <img src="sernai.jpeg" alt="Serunai" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Serunai</h3>
+                        <p>Alat musik tiup tradisional Minang dengan suara yang melengking dan melankolis.</p>
+                        <button class="play-button micro-interaction" data-audio-target="serunai-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="music-card section-fade-in" data-instrument="sampek">
+                    <img src="sampek.webp" alt="Sampek" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Sampek</h3>
+                        <p>Alat musik petik tradisional Suku Dayak, Kalimantan. Penuh nilai sakral dan spiritual.</p>
+                        <button class="play-button micro-interaction" data-audio-target="sampek-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="music-card section-fade-in" data-instrument="rebab">
+                    <img src="rebab.jpeg" alt="Rebab" class="card-image hover-scale">
+                    <div class="card-content">
+                        <h3>Rebab</h3>
+                        <p>Alat musik gesek yang hadir dalam Gamelan. Peran utamanya adalah memimpin melodi.</p>
+                        <button class="play-button micro-interaction" data-audio-target="rebab-sound">
+                            <span class="icon-text">▶ Putar Suara</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="section-artikel" class="section-padding article-premium">
+            <h2 class="section-title cinzel section-fade-in">Aksara Suara: Filosofi dan Sejarah</h2>
+            
+            <article class="article-content section-fade-in">
+                <figure class="article-figure">
+                    <img src="images/artikel-gamelan-filosofi.jpg" alt="Ilustrasi Gamelan Jawa">
+                    <figcaption>Gamelan: Harmoni Keseimbangan Kosmos</figcaption>
+                </figure>
+                
+                <h3>Epos Suara Kerajaan: Menggali Filosofi Gamelan</h3>
+                <p class="drop-cap">Gamelan bukanlah sekadar kumpulan instrumen, melainkan sebuah <strong>mikrokosmos</strong> yang merefleksikan tatanan hidup dan spiritualitas Jawa. Setiap instrumen—dari gong ageng yang melambangkan permulaan hingga bonang yang mengisi ritme—memiliki peran penting yang tak terpisahkan.</p>
+
+                <p>Dalam upacara adat, Gamelan berperan sebagai penanda waktu sakral dan penjaga keseimbangan. Suara Gamelan diyakini dapat menghubungkan dimensi manusia dengan dimensi leluhur, menjadikannya salah satu warisan budaya tak benda yang paling berharga. Perkembangannya pun terus berlanjut, beradaptasi dari lingkungan keraton yang eksklusif hingga panggung global yang modern.</p>
+                
+                <h3>Peran dalam Upacara Adat dan Perkembangan Modern</h3>
+                <p>Alat musik Nusantara selalu terikat erat dengan siklus kehidupan. Tifa, misalnya, selalu mengiringi tarian perang dan pesta panen di Papua, sementara Sasando dimainkan dalam ritual penyambutan tamu penting di Rote. Filosofi suaranya selalu mengakar pada alam dan keyakinan spiritual lokal. </p>
+
+                <p>Saat ini, seniman muda berupaya menjaga otentisitas suara sembari memadukannya dengan genre kontemporer. Upaya ini bukan hanya melestarikan, tapi juga memperkenalkan warisan sonik ini kepada audiens yang lebih luas, membuktikan bahwa alat musik tradisional tetap relevan di era digital. Keberhasilan inovasi ini bergantung pada pemahaman mendalam tentang sejarah dan kearifan yang terkandung di dalamnya.</p>
+            </article>
+        </section>
+        
+        <section id="galeri" class="section-padding">
+            <h2 class="section-title cinzel section-fade-in">Galeri Purna Rupa</h2>
+            <p class="section-subtitle section-fade-in">Sajian visual detail dari setiap ukiran dan rupa alat musik.</p>
+
+            <div class="gallery-grid section-fade-in">
+                <img src="rebab.jpeg" alt="Detail Rebab" class="gallery-item hover-scale" data-large-src="images/g1-large.jpg">
+                <img src="tida.jpeg" alt="Ukiran Tifa" class="gallery-item hover-scale" data-large-src="images/g2-large.jpg">
+                <img src="sasando.jpeg" alt="Pembuatan Sasando" class="gallery-item hover-scale" data-large-src="images/g3-large.jpg">
+                <img src="angklung.jpg" alt="Detail Angklung" class="gallery-item hover-scale" data-large-src="images/g4-large.jpg">
+                <img src="kolintang.jpeg" alt="Kolintang Ensemble" class="gallery-item hover-scale" data-large-src="images/g5-large.jpg">
+                <img src="sampek.webp" alt="Sampek Dayak" class="gallery-item hover-scale" data-large-src="images/g6-large.jpg">
+            </div>
+        </section>
+    </main>
+    
+    <div id="lightbox-overlay" class="lightbox-overlay">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img id="lightbox-image" src="" alt="Galeri Alat Musik">
+        </div>
+    </div>
+
+    <footer class="premiere-footer">
+        <p>&copy; 2025 Etnika Aksara. Warisan Suara Nusantara.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
